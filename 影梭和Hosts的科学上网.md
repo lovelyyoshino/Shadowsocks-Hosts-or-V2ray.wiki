@@ -16,3 +16,5 @@
 ![](https://i.imgur.com/upTVEr3.gif)
 ----------
 [Host](./Hosts(Ipv4-or-Ipv6))
+[Shadowsocks](./Shadowsocks（影梭））
+[Shadowsocks(账户)](./Public账户）
