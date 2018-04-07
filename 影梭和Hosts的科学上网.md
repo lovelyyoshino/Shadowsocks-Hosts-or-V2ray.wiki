@@ -13,4 +13,4 @@
 
 **请于24小时之内删掉与本项目相关的一切内容，否则出现一切问题本站作者概不负责。**
 
-[Host](./wiki/Shadowsocks（影梭）-or-Hosts)
+[Host](./Shadowsocks（影梭）-or-Hosts)
