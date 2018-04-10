@@ -21,4 +21,4 @@
 
 [Shadowsocks(账户)](./Public账户)
 
-[Shadowsoc客户端](./客户端)
+[Shadowsocks客户端](./客户端)
