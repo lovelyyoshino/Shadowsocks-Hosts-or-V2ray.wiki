@@ -34,7 +34,7 @@
 
 	###### **[ssr订阅链接](https://raw.githubusercontent.com/max2max/freess/master/freenode.txt)**
 
-        #### 3. 一些SSR机场
+	#### 3. 一些SSR机场
   
 	###### **[geckoiplc](https://geckoiplc.com/login): 丐版SSR，平均一个月15元150G（由于没有邀请机制，较为不安全）。支付方式：支付宝+微信**
   
