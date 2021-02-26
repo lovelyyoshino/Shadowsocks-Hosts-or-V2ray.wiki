@@ -16,7 +16,7 @@
 
 	###### **[NoBey](https://github.com/NoBey/Shadowsocks-free) 自建**
 
-        ###### **[learnhard-cn账户爬取的SS/SSR 账号](https://github.com/learnhard-cn/free_proxy_ss)，在订阅区添加[链接](https://raw.githubusercontent.com/learnhard-cn/free_proxy_ss/main/free)即可**
+	###### **[learnhard-cn账户爬取的SS/SSR 账号](https://github.com/learnhard-cn/free_proxy_ss)，在订阅区添加[链接](https://raw.githubusercontent.com/learnhard-cn/free_proxy_ss/main/free)即可**
 
 	#### 2. 其他网站上面存在的Shadowsocks账号
 
