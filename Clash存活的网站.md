@@ -65,3 +65,28 @@
 这里的 c = 可以选择地区，包括 AT,CN,IN,HK,JP,NL,RU,SG,TW,US…。speed = 可以设定速度，单位是 MB。type = 是使用的协议，包括 ss，ssr，vmess，trojan。
 
 那么根据这里给出的 provider，我们就可以配置订阅链接文件了
+
+Clash Proxy Provider 使用说明：
+[https://10101.io/2020/02/12/use-clash-proxy-provider-with-subconverter](https://10101.io/2020/02/12/use-clash-proxy-provider-with-subconverter)
+```json
+proxy-provider:
+	name: # provider 名字
+		type: # provider 类型，可以是 http 或者 file，分别为远程链接和本地文件。
+		path: # 文件保存路径，可以为绝对路径，./ 相对于 clash home 文件夹
+		url: # 类型为 http 时，填写的 URL 链接
+		interval: # 类型为 http 时，订阅自动更新周期
+		health-check: # 健康检查选项
+			enable:	# true or false
+			url: # 测试地址，可以为 http://www.gstatic.com/generate_204
+			interval: # 测试间隔
+```
+
+其中，url 或者 file 类型的 provider 中节点写法如下：
+
+```json
+proxies:
+  - {name: 1, server: 1.1.1.1, port: 34119, type: ss, cipher: rc4-md5, password: 3M3duq}
+  - {name: 2, server: 1.1.1.2, port: 34119, type: ss, cipher: rc4-md5, password: 3M3duq}
+  - {name: 3, server: 1.1.1.3, port: 35119, type: ss, cipher: rc4-md5, password: 3M3duq}
+  - {name: 4, server: 1.1.1.4, port: 35119, type: ss, cipher: rc4-md5, password: 3M3duq}
+```
