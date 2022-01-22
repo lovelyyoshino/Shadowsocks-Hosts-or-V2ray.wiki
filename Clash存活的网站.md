@@ -68,7 +68,7 @@
 
 Clash Proxy Provider 使用说明：
 [https://10101.io/2020/02/12/use-clash-proxy-provider-with-subconverter](https://10101.io/2020/02/12/use-clash-proxy-provider-with-subconverter)
-```json
+```xml
 proxy-provider:
 	name: # provider 名字
 		type: # provider 类型，可以是 http 或者 file，分别为远程链接和本地文件。
@@ -83,10 +83,57 @@ proxy-provider:
 
 其中，url 或者 file 类型的 provider 中节点写法如下：
 
-```json
+```xml
 proxies:
   - {name: 1, server: 1.1.1.1, port: 34119, type: ss, cipher: rc4-md5, password: 3M3duq}
   - {name: 2, server: 1.1.1.2, port: 34119, type: ss, cipher: rc4-md5, password: 3M3duq}
   - {name: 3, server: 1.1.1.3, port: 35119, type: ss, cipher: rc4-md5, password: 3M3duq}
   - {name: 4, server: 1.1.1.4, port: 35119, type: ss, cipher: rc4-md5, password: 3M3duq}
 ```
+
+#### 使用示例:
+
+```xml
+# proxy-provider 字段
+proxy-provider:
+  example:
+    type: http
+    path: ./example.yaml
+    url: https://example.com	# clash provider 订阅链接
+    interval: 3600
+    health-check:
+        enable: true
+        url: http://www.gstatic.com/generate_204
+        interval: 300
+
+# 在 Proxy Group 中使用 proxy-provider
+Proxy Group:
+  - name: PROXY
+    type: select
+    use:	# 引入 proxy-provider 使用 use 关键字
+      - example
+```
+
+#### 配置
+配置的时候可以先选择上方的远程配置文件一键导入
+
+```bash
+https://proxypoolsstest.herokuapp.com/clash/config
+```
+
+然后编辑修改节点的 Provider 等相关信息。
+
+如果你不想用 Provider 来直接编辑，可以复制链接到浏览器并访问，会给出 proxies 节点。
+
+![](https://cdn.jsdelivr.net/gh/wdm1732418365/CDN/New%20folder/Snipaste_2021-01-15_21-43-29.webp)
+
+然后把 Proxies 复制到配置文件中进行编辑
+
+![](https://cdn.jsdelivr.net/gh/wdm1732418365/CDN/New%20folder/Snipaste_2021-01-15_21-44-02.webp)
+
+#### 速度
+他给的速度一般不可信，因为会根据实际地理位置、运营商等差异有所不同。
+
+自己多测试几个节点，肯定能找到好的，说不定就能找到如下图所示的中高速节点呢
+
+![](https://cdn.jsdelivr.net/gh/wdm1732418365/CDN/New%20folder/QQ%E5%9B%BE%E7%89%8720210115214813.webp)
