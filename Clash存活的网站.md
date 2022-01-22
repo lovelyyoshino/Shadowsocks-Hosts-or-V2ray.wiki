@@ -38,6 +38,32 @@
 
 [https://www.linbaoz.com/](https://www.linbaoz.com/)
 
+[https://jiedian.faka77.tk/](https://jiedian.faka77.tk/)
+
+[https://proxy.leefake.xyz/](https://proxy.leefake.xyz/)
+
+[https://us-proxypool.herokuapp.com/](https://us-proxypool.herokuapp.com/)
+
+[https://baby-besitgift.com/](https://baby-besitgift.com/)
+
+[http://104.128.81.6:8080/](http://104.128.81.6:8080/)
+
+[https://hk.xhrzg2017.xyz/](https://hk.xhrzg2017.xyz/)
+
+[http://wxshi.top:9090/](http://wxshi.top:9090/)
+
+[https://proxy.whuboy.com/](https://proxy.whuboy.com/)
+
+[http://149.248.8.112/](http://149.248.8.112/)
+
+[http://www.fuckgfw.tk/](http://www.fuckgfw.tk/)
+
+[https://proxies.bihai.cf/](https://proxies.bihai.cf/)
+
+[https://free.dswang.ga/](https://free.dswang.ga/)
+
+[https://fq.lonxin.net/](https://fq.lonxin.net/)
+
 不知道那里的小猫咪链接 [https://raw.githubusercontent.com/adiwzx/freenode/main/adispeed.yml](https://raw.githubusercontent.com/adiwzx/freenode/main/adispeed.yml)
 
 伊朗 小猫咪 [https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.yml](https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.yml)
