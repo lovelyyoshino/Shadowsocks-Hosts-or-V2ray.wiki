@@ -64,6 +64,8 @@
 
 [https://fq.lonxin.net/](https://fq.lonxin.net/)
 
+[自由壁虎](https://freegecko.com/)
+
 不知道那里的小猫咪链接 [https://raw.githubusercontent.com/adiwzx/freenode/main/adispeed.yml](https://raw.githubusercontent.com/adiwzx/freenode/main/adispeed.yml)
 
 伊朗 小猫咪 [https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.yml](https://raw.githubusercontent.com/AzadNetCH/Clash/main/AzadNet.yml)
